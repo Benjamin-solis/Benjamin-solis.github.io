@@ -1,77 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Primera Página</title>
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css"> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional de Benjamin Solis, estudiante de Ingeniería Civil en Computación.">
+  <title>Benjamin Solis — Portfolio</title>
+  <style>
+    :root{--bg:#08111f;--surface:#0f1d31;--surface2:#132842;--text:#f6f8fb;--muted:#9db0c8;--line:rgba(255,255,255,.12);--accent:#64e6c2;--accent2:#7b8cff;--shadow:0 24px 70px rgba(0,0,0,.28)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 10%,rgba(123,140,255,.18),transparent 28%),radial-gradient(circle at 10% 30%,rgba(100,230,194,.1),transparent 25%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(8,17,31,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em}.brand span{color:var(--accent)}.nav-links{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.nav-links a:hover{color:var(--text)}.hero{min-height:calc(100vh - 72px);display:grid;align-items:center;padding:90px 0 100px;position:relative;overflow:hidden}.orb{position:absolute;width:380px;height:380px;border-radius:50%;border:1px solid rgba(100,230,194,.2);right:-130px;top:90px;box-shadow:0 0 0 40px rgba(100,230,194,.03),0 0 0 80px rgba(100,230,194,.02);animation:float 8s ease-in-out infinite}.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.15em;font-size:.78rem}.hero h1{max-width:800px;font-size:clamp(3.2rem,9vw,7.5rem);line-height:.95;letter-spacing:-.08em;margin:20px 0 28px}.hero h1 em{font-style:normal;color:var(--accent)}.hero p{max-width:620px;font-size:1.18rem;color:var(--muted)}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:999px;border:1px solid var(--line);font-weight:700;transition:.25s ease}.btn.primary{background:var(--accent);color:#062019;border-color:var(--accent)}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(100,230,194,.18)}.section{padding:100px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}.section h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1;letter-spacing:-.06em;margin:8px 0}.section-intro{max-width:520px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}.stat,.card{background:linear-gradient(145deg,rgba(19,40,66,.88),rgba(15,29,49,.88));border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.stat{padding:24px}.stat strong{display:block;font-size:2.1rem;color:var(--accent)}.stat span{color:var(--muted);font-size:.9rem}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}.filter{background:transparent;color:var(--muted);border:1px solid var(--line);padding:9px 14px;border-radius:999px;cursor:pointer}.filter.active,.filter:hover{color:var(--bg);background:var(--accent);border-color:var(--accent)}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:24px;min-height:250px;display:flex;flex-direction:column;transition:.3s ease}.card:hover{transform:translateY(-8px);border-color:rgba(100,230,194,.55)}.card-top{display:flex;justify-content:space-between;gap:12px}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:rgba(100,230,194,.12);color:var(--accent);font-weight:800}.tag{font-size:.76rem;color:var(--accent);border:1px solid rgba(100,230,194,.3);border-radius:999px;padding:4px 8px;height:max-content}.card h3{margin:30px 0 8px;font-size:1.3rem}.card p{color:var(--muted);margin:0 0 22px}.card-link{margin-top:auto;color:var(--accent);font-weight:700}.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}.about-copy{font-size:1.15rem;color:var(--muted)}.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.skill{padding:8px 12px;border-radius:10px;background:rgba(123,140,255,.13);color:#cbd1ff}.contact{border-radius:28px;padding:48px;background:linear-gradient(120deg,rgba(100,230,194,.16),rgba(123,140,255,.16));border:1px solid var(--line)}.contact h2{margin-top:0}.footer{padding:30px 0;color:var(--muted);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.show{opacity:1;transform:none}@keyframes float{50%{transform:translateY(22px) rotate(8deg)}}@media(max-width:800px){.nav-links{display:none}.hero{padding-top:70px}.stats,.projects,.about{grid-template-columns:1fr}.section{padding:70px 0}.section-head{display:block}.orb{width:240px;height:240px;right:-130px;top:130px}.footer{display:block}.footer>*{margin:8px 0}}
+  </style>
 </head>
-
-<body class="bg-clay">
-
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <div class="container">
-        <a class="navbar-brand" href="#">Benjamin Solis</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
-                <li class="nav-item"><a class="nav-link" href="#mostrarnoticias">Noticias</a></li>
-
-            </ul>
-        </div>
-    </div>
-</nav>
-
-<div class="alert alert-info" role="alert">
-  ¡Bienvenidos a toda la gente de chile y el mundo!
-  
-</div>
-
-<h1 class="centrar-h1">Mi página personal</h1>
-<img src="images/ben.jpeg" alt="Mi foto" class="foto-personal">
-
-<div class="container">
-
-    <h4>If you want to contact me, write me down here</h4>
-    <input type="text" id="mensajeInput" placeholder="write here">
-    <button onclick="mostrarMensaje()">Enviar</button>
-
-    <p id="mensajeConfirmacion" class="mensajeOculto">Message sent</p>
-    <p>
-    <a href="https://www.ejemplo.com" target="_blank">GitHub</a> 
-    </p>
-
-    <div id="hobbies" class="container">
-        <h2 class="text-center text-info">Hobbies</h2>
-
-        <div class="row align-items-center">
-            <div class="col-12 col-md-3">
-                <h2 class="text-success">Swimming</h2>
-                <p class=" text-info"> One of my favorite sports is swimming...</p>
-            </div>
-            <div class="col-12 col-md-3 text-center">
-                <img src="images/n.jpg" class="img-fluid rounded" alt="Swimming">
-            </div>
-            <div class="col-12 col-md-3">
-                <h2 class="text-success">Music</h2>
-                <p class=" text-info"> Music has been one of my favorite hobbies...</p>
-            </div>
-            <div class="col-12 col-md-3 text-center">
-                <img src="images/g.jpg" class="img-fluid rounded" alt="guitar">
-            </div>
-        </div>
-    </div>
-
-    <div id="mostrarnoticias"></div> 
-</div>
-
-<script src="script.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
-
+<body>
+  <nav class="nav"><div class="wrap nav-inner"><a class="brand" href="#top">Benjamin<span>.</span></a><div class="nav-links"><a href="#work">Proyectos</a><a href="#about">Sobre mí</a><a href="#contact">Contacto</a></div></div></nav>
+  <main id="top">
+    <section class="hero"><div class="orb"></div><div class="wrap reveal"><div class="eyebrow">Ingeniería · Tecnología · Producto</div><h1>Construyo ideas que <em>funcionan</em> en el mundo real.</h1><p>Soy Benjamin Solis, estudiante de Ingeniería Civil en Computación en la Universidad de los Andes. Me interesa crear productos web y móviles útiles, claros y bien diseñados.</p><div class="actions"><a class="btn primary" href="#work">Ver proyectos</a><a class="btn" href="https://github.com/Benjamin-solis" target="_blank" rel="noreferrer">Visitar GitHub ↗</a></div><div class="stats"><div class="stat"><strong>15+</strong><span>proyectos públicos</span></div><div class="stat"><strong>Full-stack</strong><span>web, móvil y datos</span></div><div class="stat"><strong>Chile</strong><span>disponible para colaborar</span></div></div></div></section>
+    <section class="section" id="work"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Trabajo seleccionado</div><h2>Proyectos con propósito.</h2></div><p class="section-intro">Una selección de aplicaciones y experimentos que muestran cómo pienso, diseño y construyo.</p></div><div class="filters reveal"><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="web">Web</button><button class="filter" data-filter="product">Producto</button><button class="filter" data-filter="data">Datos</button></div><div class="projects">
+      <article class="card reveal" data-category="web product"><div class="card-top"><div class="icon">CF</div><span class="tag">JavaScript</span></div><h3>CaBeFlix</h3><p>Biblioteca audiovisual con cuentas, catálogo compartido, autenticación y reglas de acceso.</p><a class="card-link" href="https://github.com/Benjamin-solis/CaBeFlix" target="_blank" rel="noreferrer">Ver proyecto ↗</a></article>
+      <article class="card reveal" data-category="web product"><div class="card-top"><div class="icon">UT</div><span class="tag">React · TypeScript</span></div><h3>UniTrato</h3><p>Plataforma de compraventa entre estudiantes universitarios, pensada para una comunidad real.</p><a class="card-link" href="https://github.com/Benjamin-solis/UniTrato" target="_blank" rel="noreferrer">Ver proyecto ↗</a></article>
+      <article class="card reveal" data-category="web"><div class="card-top"><div class="icon">CR</div><span class="tag">Next.js</span></div><h3>Carpool UAndes</h3><p>Prototipo de movilidad con mapas, rutas por calles y flujos diferenciados para pasajeros y conductores.</p><a class="card-link" href="https://github.com/Benjamin-solis/carpool-uandes" target="_blank" rel="noreferrer">Ver proyecto ↗</a></article>
+      <article class="card reveal" data-category="web product"><div class="card-top"><div class="icon">M3</div><span class="tag">E-commerce</span></div><h3>MOLD3D</h3><p>Catálogo y experiencia de compra para una empresa chilena de impresión 3D.</p><a class="card-link" href="https://github.com/Benjamin-solis/mold3d" target="_blank" rel="noreferrer">Ver proyecto ↗</a></article>
+      <article class="card reveal" data-category="web data"><div class="card-top"><div class="icon">AS</div><span class="tag">Rails · PostgreSQL</span></div><h3>Apolostore</h3><p>Tienda online con gestión de inventario, autenticación y persistencia de datos.</p><a class="card-link" href="https://github.com/Benjamin-solis/apolostore" target="_blank" rel="noreferrer">Ver proyecto ↗</a></article>
+      <article class="card reveal" data-category="product"><div class="card-top"><div class="icon">SG</div><span class="tag">HTML · Games</span></div><h3>SparksGames</h3><p>Una experiencia interactiva que demuestra exploración, juego y creatividad en la web.</p><a class="card-link" href="https://github.com/Benjamin-solis/SparksGames" target="_blank" rel="noreferrer">Ver proyecto ↗</a></article>
+    </div></div></section>
+    <section class="section" id="about"><div class="wrap about"><div class="reveal"><div class="eyebrow">Sobre mí</div><h2>Curioso por naturaleza, obsesivo con los detalles.</h2></div><div class="reveal"><p class="about-copy">Me gusta moverme entre la lógica de los sistemas y la experiencia de las personas. Actualmente exploro desarrollo web y móvil, diseño de bases de datos, arquitectura de software e inteligencia artificial aplicada.</p><div class="skills"><span class="skill">React</span><span class="skill">Node.js</span><span class="skill">Python</span><span class="skill">SQL</span><span class="skill">PostgreSQL</span><span class="skill">Docker</span><span class="skill">Ruby on Rails</span><span class="skill">C/C++</span></div></div></div></section>
+    <section class="section" id="contact"><div class="wrap"><div class="contact reveal"><div class="eyebrow">Hablemos</div><h2>¿Tienes una idea o un desafío?</h2><p class="section-intro">Estoy abierto a colaborar en proyectos interesantes, prácticas y oportunidades donde pueda aprender y aportar.</p><div class="actions"><a class="btn primary" href="mailto:basolis@miuandes.cl">Escribirme por email</a><a class="btn" href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
+  </main>
+  <footer class="wrap footer"><span>© 2026 Benjamin Solis</span><span>Diseñado y construido con intención.</span></footer>
+  <script>const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.isIntersecting&&e.target.classList.add('show')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('[data-category]').forEach(card=>card.style.display=f==='all'||card.dataset.category.includes(f)?'flex':'none')}));</script>
+</body>
+</html>
